@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Інформація про предмети</title>
+  <style>
+    body {
+      background: linear-gradient(120deg, #f0f8ff 0%, #e6e6fa 100%);
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+      padding: 36px 40px 32px 40px;
+    }
+    h1 {
+      color: #1a237e;
+      text-align: center;
+      margin-bottom: 28px;
+      text-shadow: 0 2px 8px #b3c6ff;
+    }
+    h2 {
+      color: #3949ab;
+      margin-top: 24px;
+      margin-bottom: 18px;
+      border-left: 5px solid #90caf9;
+      padding-left: 12px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-bottom: 24px;
+      background: #f8fbff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px #b3c6ff33;
+    }
+    th, td {
+      border: 1px solid #b3c6ff;
+      padding: 12px 8px;
+      text-align: center;
+      font-size: 1.07em;
+    }
+    th {
+      background: linear-gradient(90deg, #1976d2 60%, #64b5f6 100%);
+      color: #fff;
+      font-weight: 600;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 24px;
+      display: flex;
+      gap: 18px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    ul li {
+      background: #e3f2fd;
+      border-radius: 16px;
+      padding: 8px 18px;
+      margin-bottom: 6px;
+      font-weight: 500;
+      color: #1976d2;
+      box-shadow: 0 2px 8px #b3c6ff22;
+    }
+    @media (max-width: 700px) {
+      .container { padding: 12px 2px; }
+      table, th, td { font-size: 0.95em; }
+      ul { flex-direction: column; gap: 8px; }
+    }
+    a.button {
+      text-decoration: none;
+      color: #fff;
+      background: linear-gradient(90deg, #1976d2 60%, #64b5f6 100%);
+      padding: 10px 26px;
+      border-radius: 24px;
+      font-weight: 500;
+      box-shadow: 0 2px 8px #b3c6ff44;
+      transition: background 0.2s, transform 0.2s;
+      display: inline-block;
+      margin-top: 18px;
+    }
+    a.button:hover {
+      background: linear-gradient(90deg, #1565c0 60%, #42a5f5 100%);
+      transform: translateY(-2px) scale(1.04);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Інформація про предмети</h1>
+
+    <h2>Опис предметів</h2>
+    <table>
+      <tr><th>Предмет</th><th>Короткий опис</th><th>Тип занять</th></tr>
+      <tr><td>Іноземна мова</td><td>Розвиток мовних навичок для професійного спілкування</td><td>Лекції, практичні</td></tr>
+      <tr><td>Психологія та педагогіка</td><td>Основи навчання та поведінки людини</td><td>Лекції, семінари</td></tr>
+      <tr><td>Філософія</td><td>Історія філософських ідей та критичне мислення</td><td>Лекції</td></tr>
+      <tr><td>Фізичне виховання</td><td>Формування здорового способу життя</td><td>Практичні</td></tr>
+      <tr><td>Соціологія</td><td>Аналіз суспільних процесів та структур</td><td>Лекції, семінари</td></tr>
+      <tr><td>Прикладна інформатика</td><td>Застосування ІТ у бізнесі та економіці</td><td>Лекції, лабораторні</td></tr>
+      <tr><td>Вища математика</td><td>Математичні методи для аналізу та моделювання</td><td>Лекції, практичні</td></tr>
+      <tr><td>Вступ до спеціальності</td><td>Ознайомлення з професійною сферою</td><td>Лекції</td></tr>
+    </table>
+
+    <h2>Розклад дзвінків</h2>
+    <ul>
+      <li>1 пара: 8:30 – 9:45</li>
+      <li>2 пара: 10:00 – 11:15</li>
+      <li>3 пара: 11:30 – 12:45</li>
+      <li>4 пара: 13:00 – 14:15</li>
+    </ul>
+
+    <h2>Розклад занять</h2>
+    <table>
+      <tr>
+        <th>День</th>
+        <th>1 пара</th>
+        <th>2 пара</th>
+        <th>3 пара</th>
+        <th>4 пара</th>
+      </tr>
+      <tr>
+        <td>Понеділок</td>
+        <td>Іноземна мова</td>
+        <td>Психологія та педагогіка</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+      <tr>
+        <td>Вівторок</td>
+        <td>Філософія</td>
+        <td>Фізичне виховання</td>
+        <td>Прикладна інформатика</td>
+        <td>Прикладна інформатика</td>
+      </tr>
+      <tr>
+        <td>Середа</td>
+        <td>Вища математика</td>
+        <td>Соціологія</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+      <tr>
+        <td>Четвер</td>
+        <td>Вступ до спеціальності</td>
+        <td>Вища математика</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+    </table>
+    <a href="index.html" class="button">На головну</a>
+  </div>
+</body>
+</html>
